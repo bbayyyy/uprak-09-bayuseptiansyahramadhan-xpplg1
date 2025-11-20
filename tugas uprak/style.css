@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header nav{
+    display: flex;
+    justify-content: right;
+    gap: 4rem;
+    font-size: larger;
+    padding: 1rem;
+    background-color: yellow;
+}
+
+.sekolah{
+    justify-content: center;
+    display: flex;
+    gap: 5rem;
+    font-size: larger;
+    padding: 4rem 10rem;
+    margin-top: -50px;
+}
+
+.paragrap{
+    display: flex;
+    align-items: center;
+    padding: 3rem 10rem;
+    gap: 10rem;
+}
+
+.paragrap .teks{
+    font-size: x-large;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header .foto {
+    width: 550px;
+    height: 500px;
+    size: 20px;
+}
+
+.teks2 {
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.penjelasan {
+    display: flex;
+    justify-content: center;
+    font-size: medium;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.tiga {
+    display: flex;
+}
+
+.moment {
+    font-size: medium;
+    color: black;
+    padding: 1%;
+    margin: 1%;
+    text-align: start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ngerti {
+    font-size: medium;
+    color: black;
+    padding: 1%;
+    margin: 1%;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.santai{
+    font-size: medium;
+    color: black;
+    padding: 1%;
+    margin: 1%;
+    text-align: end;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
